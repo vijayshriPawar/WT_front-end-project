@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>PageTurner — Online Bookstore</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="navbar">
+    <div class="nav-inner">
+      <div class="logo">
+        <span class="logo-icon">&#9679;</span>
+        <span class="logo-text">PageTurner</span>
+      </div>
+      <nav class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#books">Books</a>
+        <a href="#genres">Genres</a>
+        <a href="#about">About</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="btn-icon" title="Search">&#128269;</button>
+        <button class="btn-icon" title="Cart">&#128717; <span class="cart-count">3</span></button>
+        <button class="btn-primary">Sign In</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <p class="hero-label">New arrivals — Spring 2025</p>
+      <h1 class="hero-title">Books that<br/><em>change you.</em></h1>
+      <p class="hero-sub">Discover curated fiction, non-fiction, and rare titles<br/>delivered to your doorstep.</p>
+      <div class="hero-btns">
+        <button class="btn-primary large">Browse Collection</button>
+        <button class="btn-outline large">View Bestsellers</button>
+      </div>
+    </div>
+    <div class="hero-image-block">
+      <div class="book-stack">
+        <div class="book b1"><span>Atomic Habits</span></div>
+        <div class="book b2"><span>Sapiens</span></div>
+        <div class="book b3"><span>The Alchemist</span></div>
+        <div class="book b4"><span>Deep Work</span></div>
+      </div>
+      <div class="hero-badge">
+        <span class="badge-number">12K+</span>
+        <span class="badge-label">Titles Available</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS BAR -->
+  <div class="stats-bar">
+    <div class="stat"><strong>50,000+</strong><span>Happy Readers</span></div>
+    <div class="stat-divider"></div>
+    <div class="stat"><strong>12,000+</strong><span>Books in Stock</span></div>
+    <div class="stat-divider"></div>
+    <div class="stat"><strong>48 hrs</strong><span>Fast Delivery</span></div>
+    <div class="stat-divider"></div>
+    <div class="stat"><strong>4.9 &#9733;</strong><span>Average Rating</span></div>
+  </div>
+
+  <!-- FEATURED BOOKS -->
+  <section class="section" id="books">
+    <div class="section-header">
+      <h2>Featured Books</h2>
+      <a href="#" class="link-more">See all &rarr;</a>
+    </div>
+    <div class="books-grid">
+
+      <div class="book-card">
+        <div class="book-cover cover-1">
+          <span class="cover-title">Atomic Habits</span>
+          <span class="cover-author">James Clear</span>
+        </div>
+        <div class="book-info">
+          <span class="genre-tag">Self-Help</span>
+          <h3>Atomic Habits</h3>
+          <p class="author">James Clear</p>
+          <div class="rating">&#9733;&#9733;&#9733;&#9733;&#9733; <span>(2,341)</span></div>
+          <div class="price-row">
+            <span class="price">&#8377;499</span>
+            <span class="price-old">&#8377;699</span>
+            <button class="btn-add">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="book-card featured">
+        <span class="badge-bestseller">Bestseller</span>
+        <div class="book-cover cover-2">
+          <span class="cover-title">Sapiens</span>
+          <span class="cover-author">Yuval Noah Harari</span>
+        </div>
+        <div class="book-info">
+          <span class="genre-tag">History</span>
+          <h3>Sapiens</h3>
+          <p class="author">Yuval Noah Harari</p>
+          <div class="rating">&#9733;&#9733;&#9733;&#9733;&#9733; <span>(5,102)</span></div>
+          <div class="price-row">
+            <span class="price">&#8377;599</span>
+            <span class="price-old">&#8377;799</span>
+            <button class="btn-add">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="book-card">
+        <div class="book-cover cover-3">
+          <span class="cover-title">The Alchemist</span>
+          <span class="cover-author">Paulo Coelho</span>
+        </div>
+        <div class="book-info">
+          <span class="genre-tag">Fiction</span>
+          <h3>The Alchemist</h3>
+          <p class="author">Paulo Coelho</p>
+          <div class="rating">&#9733;&#9733;&#9733;&#9733;&#9734; <span>(3,879)</span></div>
+          <div class="price-row">
+            <span class="price">&#8377;349</span>
+            <span class="price-old">&#8377;499</span>
+            <button class="btn-add">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="book-card">
+        <div class="book-cover cover-4">
+          <span class="cover-title">Deep Work</span>
+          <span class="cover-author">Cal Newport</span>
+        </div>
+        <div class="book-info">
+          <span class="genre-tag">Productivity</span>
+          <h3>Deep Work</h3>
+          <p class="author">Cal Newport</p>
+          <div class="rating">&#9733;&#9733;&#9733;&#9733;&#9733; <span>(1,654)</span></div>
+          <div class="price-row">
+            <span class="price">&#8377;449</span>
+            <span class="price-old">&#8377;599</span>
+            <button class="btn-add">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="book-card">
+        <div class="book-cover cover-5">
+          <span class="cover-title">Rich Dad Poor Dad</span>
+          <span class="cover-author">Robert Kiyosaki</span>
+        </div>
+        <div class="book-info">
+          <span class="genre-tag">Finance</span>
+          <h3>Rich Dad Poor Dad</h3>
+          <p class="author">Robert Kiyosaki</p>
+          <div class="rating">&#9733;&#9733;&#9733;&#9733;&#9734; <span>(4,210)</span></div>
+          <div class="price-row">
+            <span class="price">&#8377;399</span>
+            <span class="price-old">&#8377;549</span>
+            <button class="btn-add">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="book-card">
+        <div class="book-cover cover-6">
+          <span class="cover-title">1984</span>
+          <span class="cover-author">George Orwell</span>
+        </div>
+        <div class="book-info">
+          <span class="genre-tag">Classic</span>
+          <h3>1984</h3>
+          <p class="author">George Orwell</p>
+          <div class="rating">&#9733;&#9733;&#9733;&#9733;&#9733; <span>(6,789)</span></div>
+          <div class="price-row">
+            <span class="price">&#8377;299</span>
+            <span class="price-old">&#8377;399</span>
+            <button class="btn-add">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- GENRES -->
+  <section class="section genres-section" id="genres">
+    <div class="section-header">
+      <h2>Browse by Genre</h2>
+    </div>
+    <div class="genres-grid">
+      <div class="genre-card gc1"><span>&#128218;</span><p>Fiction</p></div>
+      <div class="genre-card gc2"><span>&#128200;</span><p>Finance</p></div>
+      <div class="genre-card gc3"><span>&#127758;</span><p>History</p></div>
+      <div class="genre-card gc4"><span>&#9881;</span><p>Science</p></div>
+      <div class="genre-card gc5"><span>&#129504;</span><p>Psychology</p></div>
+      <div class="genre-card gc6"><span>&#128337;</span><p>Productivity</p></div>
+      <div class="genre-card gc7"><span>&#127775;</span><p>Spirituality</p></div>
+      <div class="genre-card gc8"><span>&#128217;</span><p>Classics</p></div>
+    </div>
+  </section>
+
+  <!-- BANNER -->
+  <section class="promo-banner">
+    <div class="promo-inner">
+      <div>
+        <h2>Get 20% off your first order</h2>
+        <p>Use code <strong>READ20</strong> at checkout. New users only.</p>
+      </div>
+      <button class="btn-primary large">Claim Offer</button>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="section" id="about">
+    <div class="section-header">
+      <h2>What Readers Say</h2>
+    </div>
+    <div class="testimonials-grid">
+      <div class="testimonial-card">
+        <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p>"Absolutely love the collection. Found books I couldn't locate anywhere else. Fast delivery too!"</p>
+        <div class="reviewer"><div class="avatar">AK</div><div><strong>Arjun Kulkarni</strong><span>Pune, MH</span></div></div>
+      </div>
+      <div class="testimonial-card">
+        <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p>"Great prices compared to other online stores. The packaging was excellent — books arrived in perfect condition."</p>
+        <div class="reviewer"><div class="avatar">SP</div><div><strong>Sneha Patil</strong><span>Mumbai, MH</span></div></div>
+      </div>
+      <div class="testimonial-card">
+        <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</div>
+        <p>"The genre filtering is super helpful. I discovered so many new authors through their recommendations section."</p>
+        <div class="reviewer"><div class="avatar">RJ</div><div><strong>Rahul Joshi</strong><span>Nagpur, MH</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section class="newsletter">
+    <h2>Stay in the loop</h2>
+    <p>Get weekly picks, new arrivals, and exclusive deals straight to your inbox.</p>
+    <div class="newsletter-form">
+      <input type="email" placeholder="Enter your email address" />
+      <button class="btn-primary">Subscribe</button>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="logo">
+          <span class="logo-icon">&#9679;</span>
+          <span class="logo-text">PageTurner</span>
+        </div>
+        <p>Your trusted online bookstore since 2020. Bringing stories to every doorstep.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Shop</h4>
+        <a href="#">New Arrivals</a>
+        <a href="#">Bestsellers</a>
+        <a href="#">All Genres</a>
+        <a href="#">Deals</a>
+      </div>
+      <div class="footer-col">
+        <h4>Help</h4>
+        <a href="#">My Account</a>
+        <a href="#">Track Order</a>
+        <a href="#">Returns</a>
+        <a href="#">FAQ</a>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="#">About Us</a>
+        <a href="#">Careers</a>
+        <a href="#">Blog</a>
+        <a href="#">Contact</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 PageTurner. All rights reserved.</p>
+      <p>Privacy Policy &nbsp;|&nbsp; Terms of Service</p>
+    </div>
+  </footer>
+
+  <script>
+    // Add to cart interaction
+    document.querySelectorAll('.btn-add').forEach(btn => {
+      btn.addEventListener('click', function() {
+        const countEl = document.querySelector('.cart-count');
+        let count = parseInt(countEl.textContent);
+        countEl.textContent = count + 1;
+        this.textContent = 'Added!';
+        this.style.background = '#2d6a4f';
+        setTimeout(() => {
+          this.textContent = 'Add to Cart';
+          this.style.background = '';
+        }, 1500);
+      });
+    });
+  </script>
+
+</body>
+</html>
